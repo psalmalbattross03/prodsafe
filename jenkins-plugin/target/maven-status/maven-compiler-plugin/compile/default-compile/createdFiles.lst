@@ -1,0 +1,10 @@
+io/prodsafe/jenkins/actions/BackupStatusAction.class
+META-INF/services/hudson.Plugin
+io/prodsafe/jenkins/service/BackupEngineClient.class
+META-INF/annotations/hudson.Extension.txt
+io/prodsafe/jenkins/ProdSafePlugin.class
+io/prodsafe/jenkins/config/BackupConfig.class
+io/prodsafe/jenkins/actions/RestoreBackupAction.class
+io/prodsafe/jenkins/config/ProdSafeGlobalConfig.class
+io/prodsafe/jenkins/actions/RunBackupAction.class
+META-INF/annotations/hudson.Extension

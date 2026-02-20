@@ -1,0 +1,66 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0
+                             https://maven.apache.org/xsd/maven-4.0.0.xsd">
+
+  <modelVersion>4.0.0</modelVersion>
+
+  <!-- REQUIRED so Maven can resolve Jenkins parent -->
+  <repositories>
+    <repository>
+      <id>jenkins</id>
+      <url>https://repo.jenkins-ci.org/public/</url>
+    </repository>
+  </repositories>
+
+  <pluginRepositories>
+    <pluginRepository>
+      <id>jenkins</id>
+      <url>https://repo.jenkins-ci.org/public/</url>
+    </pluginRepository>
+  </pluginRepositories>
+
+  <!-- Jenkins plugin parent -->
+  <parent>
+    <groupId>org.jenkins-ci.plugins</groupId>
+    <artifactId>plugin</artifactId>
+    <version>4.88</version>
+    <relativePath/>
+  </parent>
+
+  <groupId>io.prodsafe</groupId>
+  <artifactId>prodsafe-backup</artifactId>
+  <version>0.1.0-SNAPSHOT</version>
+  <packaging>hpi</packaging>
+
+  <name>ProdSafe Backup</name>
+  <description>Production-grade Jenkins backup and restore plugin</description>
+
+  <properties>
+    <!-- Jenkins baseline -->
+    <jenkins.version>2.440.1</jenkins.version>
+
+    <!-- Build with Java 21, target Java 17 -->
+    <java.level>17</java.level>
+  </properties>
+  <build>
+    <resources>
+      <resource>
+        <directory>src/main/resources</directory>
+        <includes>
+          <include>**/*.jelly</include>
+          <include>**/*.properties</include>
+          <include>**/*.html</include>
+        </includes>
+      </resource>
+    </resources>
+    <plugins>
+    <plugin>
+      <groupId>org.jenkins-ci.tools</groupId>
+      <artifactId>maven-hpi-plugin</artifactId>
+      <version>3.57</version>
+      <extensions>true</extensions>
+    </plugin>
+  </plugins>
+  </build>
+</project>

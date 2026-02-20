@@ -1,0 +1,58 @@
+Dec 14, 2025 11:45:09 PM org.jvnet.hudson.test.WarExploder explode
+INFO: Exploding /Users/sandeshrajbhopa/.m2/repository/org/jenkins-ci/main/jenkins-war/2.440.1/jenkins-war-2.440.1.war into /Users/sandeshrajbhopa/Desktop/programing/prodsafe/jenkins-plugin/target/jenkins-for-test
+Dec 14, 2025 11:45:10 PM org.eclipse.jetty.server.handler.ContextHandler setContextPath
+WARNING: Empty contextPath
+Dec 14, 2025 11:45:10 PM org.eclipse.jetty.server.Server doStart
+INFO: jetty-10.0.22; built: 2024-06-27T16:03:51.502Z; git: 5c8471e852d377fd726ad9b1692c35ffc5febb09; jvm 17.0.17+10-LTS
+Dec 14, 2025 11:45:10 PM org.eclipse.jetty.webapp.StandardDescriptorProcessor visitServlet
+INFO: NO JSP Support for /, did not find org.eclipse.jetty.jsp.JettyJspServlet
+Dec 14, 2025 11:45:10 PM org.eclipse.jetty.server.session.DefaultSessionIdManager doStart
+INFO: Session workerName=node0
+Dec 14, 2025 11:45:10 PM org.eclipse.jetty.server.handler.ContextHandler doStart
+INFO: Started o.e.j.w.WebAppContext@39c1fe0b{Jenkins v2.440.1,/,file:///Users/sandeshrajbhopa/Desktop/programing/prodsafe/jenkins-plugin/target/jenkins-for-test/,AVAILABLE}{/Users/sandeshrajbhopa/Desktop/programing/prodsafe/jenkins-plugin/target/jenkins-for-test}
+Dec 14, 2025 11:45:10 PM org.eclipse.jetty.server.AbstractConnector doStart
+INFO: Started ServerConnector@432034a{HTTP/1.1, (http/1.1)}{localhost:57781}
+Dec 14, 2025 11:45:10 PM org.eclipse.jetty.server.Server doStart
+INFO: Started Server@17d2ed1b{STARTING}[10.0.22,sto=0] @2873ms
+Dec 14, 2025 11:45:10 PM jenkins.InitReactorRunner$1 onAttained
+INFO: Started initialization
+Dec 14, 2025 11:45:10 PM jenkins.InitReactorRunner$1 onAttained
+INFO: Listed all plugins
+Dec 14, 2025 11:45:11 PM jenkins.InitReactorRunner$1 onAttained
+INFO: Prepared all plugins
+Dec 14, 2025 11:45:11 PM jenkins.InitReactorRunner$1 onAttained
+INFO: Started all plugins
+Dec 14, 2025 11:45:11 PM jenkins.InitReactorRunner$1 onAttained
+INFO: Augmented all extensions
+Dec 14, 2025 11:45:11 PM jenkins.InitReactorRunner$1 onAttained
+INFO: System config loaded
+Dec 14, 2025 11:45:11 PM jenkins.InitReactorRunner$1 onAttained
+INFO: System config adapted
+Dec 14, 2025 11:45:11 PM jenkins.InitReactorRunner$1 onAttained
+INFO: Loaded all jobs
+Dec 14, 2025 11:45:11 PM jenkins.InitReactorRunner$1 onAttained
+INFO: Configuration for all jobs updated
+Dec 14, 2025 11:45:11 PM jenkins.InitReactorRunner$1 onAttained
+INFO: Completed initialization
+Dec 14, 2025 11:45:11 PM org.eclipse.jetty.server.Server doStart
+INFO: jetty-10.0.22; built: 2024-06-27T16:03:51.502Z; git: 5c8471e852d377fd726ad9b1692c35ffc5febb09; jvm 17.0.17+10-LTS
+Dec 14, 2025 11:45:11 PM org.eclipse.jetty.server.session.DefaultSessionIdManager doStart
+INFO: Session workerName=node0
+Dec 14, 2025 11:45:11 PM org.eclipse.jetty.server.handler.ContextHandler doStart
+INFO: Started o.e.j.s.ServletContextHandler@30ca0779{/,null,AVAILABLE}
+Dec 14, 2025 11:45:11 PM org.eclipse.jetty.server.AbstractConnector doStart
+INFO: Started ServerConnector@47be0f9b{HTTP/1.1, (http/1.1)}{0.0.0.0:57783}
+Dec 14, 2025 11:45:11 PM org.eclipse.jetty.server.Server doStart
+INFO: Started Server@4bd51d3e{STARTING}[10.0.22,sto=0] @4220ms
+Dec 14, 2025 11:45:12 PM org.eclipse.jetty.server.Server doStop
+INFO: Stopped Server@17d2ed1b{STOPPING}[10.0.22,sto=0]
+Dec 14, 2025 11:45:12 PM org.eclipse.jetty.server.AbstractConnector doStop
+INFO: Stopped ServerConnector@432034a{HTTP/1.1, (http/1.1)}{localhost:0}
+Dec 14, 2025 11:45:12 PM org.eclipse.jetty.server.handler.ContextHandler doStop
+INFO: Stopped o.e.j.w.WebAppContext@39c1fe0b{Jenkins v2.440.1,/,file:///Users/sandeshrajbhopa/Desktop/programing/prodsafe/jenkins-plugin/target/jenkins-for-test/,STOPPED}{/Users/sandeshrajbhopa/Desktop/programing/prodsafe/jenkins-plugin/target/jenkins-for-test}
+Dec 14, 2025 11:45:12 PM hudson.lifecycle.Lifecycle onStatusUpdate
+INFO: Stopping Jenkins
+Dec 14, 2025 11:45:12 PM hudson.lifecycle.Lifecycle onStatusUpdate
+INFO: Jenkins stopped
+Dec 14, 2025 11:45:12 PM org.jvnet.hudson.test.TemporaryDirectoryAllocator dispose
+INFO: deleting /Users/sandeshrajbhopa/Desktop/programing/prodsafe/jenkins-plugin/target/tmp/j h8147364031171311481

@@ -1,0 +1,10 @@
+<?jelly escape-by-default="true"?>
+<j:jelly xmlns:j="jelly:core">
+  <div>
+    <h2>ProdSafe Backup Plugin</h2>
+    <p style="color:red">
+      Production-grade Jenkins backup and restore integration.
+    </p>
+    <p> this is simple text </p>
+  </div>
+</j:jelly>

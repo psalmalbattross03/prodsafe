@@ -1,0 +1,33 @@
+<?jelly escape-by-default="true"?>
+<j:jelly
+    xmlns:j="jelly:core"
+    xmlns:l="/lib/layout"
+    xmlns:f="/lib/form">
+
+  <l:layout title="ProdSafe Backup">
+    <l:main-panel>
+
+      <h1>ProdSafe Backup</h1>
+
+      <p>
+        Production-grade Jenkins backup and restore system.
+      </p>
+
+      <hr/>
+
+      <h2>Backup Actions</h2>
+
+      <f:form method="post" action="run">
+        <f:submit value="Run Backup" />
+      </f:form>
+
+      <br/>
+
+      <f:form method="get" action="status">
+        <f:submit value="View Backup Status (JSON)" />
+      </f:form>
+
+    </l:main-panel>
+  </l:layout>
+
+</j:jelly>

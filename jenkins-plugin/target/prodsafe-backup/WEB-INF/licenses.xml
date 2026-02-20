@@ -1,0 +1,2 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<l:dependencies xmlns:l='licenses' groupId='io.prodsafe' artifactId='prodsafe-backup' version='0.1.0-SNAPSHOT'><l:dependency name='ProdSafe Backup' groupId='io.prodsafe' artifactId='prodsafe-backup' version='0.1.0-SNAPSHOT' url=''><l:description>Production-grade Jenkins backup and restore plugin</l:description></l:dependency></l:dependencies>

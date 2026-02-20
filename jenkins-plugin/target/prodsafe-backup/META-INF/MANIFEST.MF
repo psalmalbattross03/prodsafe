@@ -1,0 +1,23 @@
+Manifest-Version: 1.0
+Created-By: Maven Archiver 3.6.0
+Build-Jdk-Spec: 17
+Specification-Title: ProdSafe Backup
+Specification-Version: 0.1
+Implementation-Title: ProdSafe Backup
+Implementation-Version: 0.1.0-SNAPSHOT
+Plugin-Class: io.prodsafe.jenkins.ProdSafePlugin
+Group-Id: io.prodsafe
+Artifact-Id: prodsafe-backup
+Short-Name: prodsafe-backup
+Long-Name: ProdSafe Backup
+Plugin-Version: 0.1.0-SNAPSHOT (private-8015ac9c-sandeshrajbhopa)
+Hudson-Version: 2.440.1
+Jenkins-Version: 2.440.1
+Plugin-Developers: 
+Plugin-ScmConnection: scm:git:https://github.com/jenkinsci/plugin-pom.gi
+ t/prodsafe-backup
+Plugin-ScmTag: plugin-4.88
+Plugin-ScmUrl: https://github.com/jenkinsci/plugin-pom/prodsafe-backup
+Plugin-GitHash: 8015ac9c387cc74aadfc5c025ceaae016e066ac0
+Implementation-Build: 8015ac9c387cc74aadfc5c025ceaae016e066ac0
+

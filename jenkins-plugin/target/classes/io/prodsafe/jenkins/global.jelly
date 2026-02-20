@@ -1,0 +1,10 @@
+<?jelly escape-by-default="true"?>
+<j:jelly xmlns:j="jelly:core">
+
+  <h2>ProdSafe Backup – Global Configuration</h2>
+
+  <p>
+    Configuration will be added in a later phase.
+  </p>
+
+</j:jelly>
